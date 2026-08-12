@@ -1,0 +1,38 @@
+
+  instant
+  ──────────────────────────────────────────────────────────────────────────
+  pattern            first feedback  first content   complete      dead   shift
+  spinner                      1 ms         134 ms     134 ms    133 ms    0 px
+  skeleton                     1 ms         135 ms     135 ms    134 ms    0 px
+  stream                       1 ms         104 ms     140 ms    103 ms    0 px
+  skeleton-stream              1 ms         100 ms     139 ms     98 ms    0 px
+  skeleton-wrong               1 ms         135 ms     135 ms    134 ms   97 px
+  optimistic                   1 ms           1 ms     132 ms    131 ms    0 px
+  prefetch                     1 ms           1 ms       1 ms      1 ms    0 px
+
+  quick
+  ──────────────────────────────────────────────────────────────────────────
+  pattern            first feedback  first content   complete      dead   shift
+  spinner                      1 ms        1131 ms    1131 ms   1130 ms    0 px
+  skeleton                     1 ms        1123 ms    1123 ms   1122 ms    0 px
+  stream                       1 ms         444 ms    1124 ms    443 ms    0 px
+  skeleton-stream              1 ms         442 ms    1126 ms    441 ms    0 px
+  skeleton-wrong               1 ms        1116 ms    1116 ms   1115 ms   97 px
+  optimistic                   1 ms           1 ms    1134 ms   1133 ms    0 px
+  prefetch                     1 ms           1 ms     529 ms    528 ms    0 px
+
+  slow
+  ──────────────────────────────────────────────────────────────────────────
+  pattern            first feedback  first content   complete      dead   shift
+  spinner                      1 ms        4430 ms    4430 ms   4429 ms    0 px
+  skeleton                     1 ms        4424 ms    4424 ms   4424 ms    0 px
+  stream                       1 ms        2320 ms    4463 ms   2320 ms    0 px
+  skeleton-stream              1 ms        2315 ms    4465 ms   2314 ms    0 px
+  skeleton-wrong               1 ms        4417 ms    4417 ms   4416 ms   97 px
+  optimistic                   1 ms           1 ms    4432 ms   4431 ms    0 px
+  prefetch                     1 ms        3843 ms    3843 ms   3843 ms    0 px
+
+  median of 5 runs per cell
+
+  wrote docs/measurements.json
+
